@@ -22,7 +22,10 @@ PKU PCB Defect Dataset (Kaggle: akhatova/pcb-defects)
 ## Results (test set)
 | Precision | Recall | mAP50 |
 |-----------|--------|-------|
-| ADD | ADD | ADD |
+| 0.864 | 0.948 | 0.967 |
+
+Tested on 60 images of one unseen PCB (303 defects). mAP50-95: 0.524.
+Weak point: precision for "short" is only 0.295 (many false alarms).
 
 ## Limitations
 - Trained on clean dataset images, so phone photos may give poor results.
